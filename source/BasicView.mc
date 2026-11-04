@@ -341,6 +341,17 @@ class BasicView extends Ui.WatchFace {
 
         switch(canvas_w) {
 
+          case 466:
+            sq_size = 6;
+            y_offset_nyan = 65;
+            s_offset_time = 190;
+            s_offset_date = 80;
+            s_yoffset_batt = 25;
+            s_xoffset_batt = canvas_w /2;
+            hasOLED = true;
+          break;
+
+
           case 454:
             sq_size = 6;
             y_offset_nyan = 65;

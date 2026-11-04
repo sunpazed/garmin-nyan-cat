@@ -13,8 +13,8 @@ bin
 .DS_Store
 .env
 old
-build.sh
-release.sh
+build.*
+release.*
 *.prg
 *.iq
 *.debug.xml

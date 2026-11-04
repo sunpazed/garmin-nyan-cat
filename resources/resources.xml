@@ -4,7 +4,7 @@
     </strings>
 
     <drawables>
-      <bitmap id="LauncherIcon" filename="bitmaps/launcher_icon.png" />
+      <bitmap id="LauncherIcon" filename="bitmaps/launcher_icon_transparent.png" />
     </drawables>
 
     <fonts>
